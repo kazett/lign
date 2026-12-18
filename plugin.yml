@@ -1,0 +1,16 @@
+name: ZLightning
+version: 1.0.0
+main: com.kazet.lightning.KillLightningPlugin
+api-version: '1.21'
+author: kazet
+description: Petir visual (tanpa damage) di lokasi player yang mati dibunuh player lain
+
+commands:
+  zlightning:
+    description: Admin command ZLightning
+    usage: /zlightning reload
+
+permissions:
+  zlightning.admin:
+    description: Boleh reload config
+    default: op

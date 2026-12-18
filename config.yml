@@ -1,0 +1,14 @@
+# ZLightning by kazet
+# Petir VISUAL doang: tanpa damage, tanpa api, drop item aman.
+
+enabled: true
+
+# true = cuma kalau dibunuh player lain. false = tiap player mati (jatuh, mob, dll) juga kena petir
+only-player-kills: true
+
+# World yang dimatiin efeknya (nama folder world)
+disabled-worlds: []
+
+messages:
+  reloaded: "&aConfig ZLightning di-reload."
+  no-permission: "&cKamu gak punya izin."
